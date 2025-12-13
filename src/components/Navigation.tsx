@@ -12,6 +12,8 @@ const Navigation = () => {
     { path: "/", label: "Home", icon: Home },
     { path: "/encrypt", label: "Encrypt", icon: Lock },
     { path: "/visualize", label: "Visualize", icon: Play },
+     { path: "/decryption", label: "Decryption", icon: Lock }, 
+    
   ];
 
   const handleNavClick = () => {
@@ -100,3 +102,5 @@ const Navigation = () => {
 };
 
 export default Navigation;
+
+

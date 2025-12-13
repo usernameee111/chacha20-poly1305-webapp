@@ -13,6 +13,7 @@ import { playStepSound } from "@/utils/audioUtils";
 import { Badge } from "@/components/ui/badge";
 import { Progress } from "@/components/ui/progress";
 
+
 const Encrypt = () => {
   const [mode, setMode] = useState<"encrypt" | "decrypt">("encrypt");
   const [algorithm, setAlgorithm] = useState("chacha20-poly1305");
