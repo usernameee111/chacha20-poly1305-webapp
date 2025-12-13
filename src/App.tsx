@@ -7,6 +7,7 @@ import Navigation from "./components/Navigation";
 import Home from "./pages/Home";
 import Encrypt from "./pages/Encrypt";
 import Visualize from "./pages/Visualize";
+import DecryptionPage from "./pages/decryption";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -23,7 +24,8 @@ const App = () => (
           <Route path="/encrypt" element={<Encrypt />} />
           <Route path="/visualize" element={<Visualize />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
-          <Route path="*" element={<NotFound />} />
+          <Route path="/decryption" element={<DecryptionPage />} />
+
         </Routes>
       </BrowserRouter>
     </TooltipProvider>
