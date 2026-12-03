@@ -109,10 +109,12 @@ This is an academic research project. For questions or contributions, please con
 
 ## 👥 Team
 
-- **Prof. Ahmad Hassan** - Research Supervisor
-- **Sarah Chen** - Lead Developer
-- **Michael Rodriguez** - Algorithm Designer
-- **Aisha Patel** - Visualization Engineer
+- **Shams Maher Goda** 
+- **Sherouk Mohammed Eissa** 
+- **Fares Elgopashy** 
+- **Fares Taha**
+- **Mohammed Gewieda**
+- **Abderahman Sameh** 
 
 ## 📚 References
 
